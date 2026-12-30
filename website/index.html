@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mic Mute is a local-first microphone mute utility with one global shortcut and clear menu-bar status on macOS and Windows.">
+  <meta name="theme-color" content="#f6f6fa">
+  <title>Mic Mute — One shortcut. Every app. Muted.</title>
+  <link rel="icon" href="assets/mic.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Mic Mute home"><img src="assets/mic.svg" alt="" width="28" height="28"><span>Mic Mute</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#shortcuts">Shortcuts</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-download" href="#download">Download</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <a class="release-pill" href="#download"><span>Free preview</span> macOS 14+</a>
+        <h1>Microphone mute that works in every app.</h1>
+        <p>One global shortcut, a clear menu-bar indicator, and nothing listening in. Mic Mute works wherever you do.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="https://github.com/anuj452005/Mic-Mute/releases/download/v0.1.0/Mic-Mute-0.1.0-macOS.dmg" download>Download for macOS</a>
+          <a class="button button-plain" href="#features">See how it works</a>
+        </div>
+        <div class="hero-note">Local test build <span>·</span> No account <span>·</span> No audio recording</div>
+      </div>
+
+      <div class="product-preview" aria-label="Preview of the Mic Mute menu-bar control">
+        <div class="preview-window">
+          <div class="preview-menubar">
+            <span class="preview-app-name">Finder</span>
+            <div class="preview-system-icons" aria-hidden="true"><span>⌁</span><span>◌</span><span>◍</span></div>
+            <span class="preview-mic"><img src="assets/mic-muted.svg" alt=""></span>
+          </div>
+          <div class="preview-desktop">
+            <div class="preview-document">
+              <div class="document-toolbar"><i></i><i></i><i></i></div>
+              <div class="document-line long"></div><div class="document-line"></div><div class="document-line short"></div>
+            </div>
+            <div class="status-menu">
+              <div class="status-label">MUTED</div>
+              <div class="menu-divider"></div>
+              <div class="menu-item selected">Toggle microphone</div>
+              <div class="menu-item">Settings…</div>
+              <div class="menu-item">Quit Mic Mute</div>
+            </div>
+          </div>
+        </div>
+        <div class="preview-caption"><span class="tiny-mic"><img src="assets/mic-muted.svg" alt=""></span> Your microphone, right in the menu bar.</div>
+      </div>
+    </section>
+
+    <section class="principles" aria-label="Product principles">
+      <span>System-wide shortcut</span><span>Native menu bar</span><span>Push to talk</span><span>Local by default</span><span>No audio capture</span>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading">
+        <p class="kicker">ALWAYS WITHIN REACH</p>
+        <h2>A whole mute button,<br>right where you need it.</h2>
+        <p>Switch applications without learning a new shortcut. Your microphone control and its current state stay in the same place.</p>
+      </div>
+      <div class="feature-layout">
+        <div class="shortcut-panel">
+          <div class="panel-label">REGISTERED SYSTEM-WIDE</div>
+          <div class="large-keys"><kbd>⌃</kbd><span>+</span><kbd>⌥</kbd><span>+</span><kbd>M</kbd></div>
+          <p>Control + Option + M on macOS</p>
+          <div class="panel-rule"></div>
+          <div class="windows-shortcut"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>M</kbd><span>on Windows</span></div>
+        </div>
+        <div class="feature-list">
+          <article><h3>Works outside the meeting window</h3><p>Mute from a document, browser tab, game, or anywhere else. You do not need to find the call first.</p></article>
+          <article><h3>Three ways to use the same key</h3><p>Toggle on a tap, hold to talk, or hold to mute. Choose the behavior that fits your call.</p></article>
+          <article><h3>Clear when something is wrong</h3><p>UNKNOWN means the state could not be verified. UNSUPPORTED means the device cannot be controlled safely. Neither is shown as muted.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section status-section">
+      <div class="section-heading centered">
+        <p class="kicker">NO SECOND GUESSING</p>
+        <h2>Live or muted, at a glance.</h2>
+        <p>Recognizable microphone icons for ordinary states. Explicit symbols for everything else.</p>
+      </div>
+      <div class="status-grid">
+        <article class="status-example"><div class="example-icon live-icon"><img src="assets/mic.svg" alt=""></div><div><h3>LIVE</h3><p>A normal microphone.</p></div></article>
+        <article class="status-example"><div class="example-icon muted-icon"><img src="assets/mic-muted.svg" alt=""></div><div><h3>MUTED</h3><p>A crossed-out microphone.</p></div></article>
+        <article class="status-example"><div class="example-icon other-icon">?</div><div><h3>UNKNOWN</h3><p>The state needs checking.</p></div></article>
+        <article class="status-example"><div class="example-icon other-icon">!</div><div><h3>UNSUPPORTED</h3><p>No safe control is available.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="shortcuts">
+      <div class="section-heading">
+        <p class="kicker">THREE MODES, ONE SHORTCUT</p>
+        <h2>Use it the way you talk.</h2>
+      </div>
+      <div class="mode-table" role="table" aria-label="Shortcut modes">
+        <div class="mode-row mode-header" role="row"><span role="columnheader">Mode</span><span role="columnheader">Press</span><span role="columnheader">Release</span></div>
+        <div class="mode-row" role="row"><strong role="cell">Toggle</strong><span role="cell">Switch between live and muted</span><span role="cell">Nothing else to do</span></div>
+        <div class="mode-row" role="row"><strong role="cell">Push to talk</strong><span role="cell">Open the microphone while held</span><span role="cell">Mute again</span></div>
+        <div class="mode-row" role="row"><strong role="cell">Hold to mute</strong><span role="cell">Mute during an interruption</span><span role="cell">Return to live</span></div>
+      </div>
+    </section>
+
+    <section class="section privacy-section" id="privacy">
+      <div class="privacy-copy">
+        <p class="kicker">PRIVATE BY DESIGN</p>
+        <h2>Nothing to record.<br>Nothing to upload.</h2>
+        <p>Mic Mute changes device controls. It does not need your meeting content, an account, or a server.</p>
+      </div>
+      <div class="privacy-list">
+        <article><h3>No audio recording</h3><p>The core mute workflow does not capture or save what you say.</p></article>
+        <article><h3>No telemetry</h3><p>No analytics profile, tracking account, or activity feed.</p></article>
+        <article><h3>Local settings</h3><p>Shortcut and device preferences stay in a local settings file.</p></article>
+        <article><h3>No audio driver</h3><p>Uses native system audio controls without a virtual device.</p></article>
+      </div>
+    </section>
+
+    <section class="download-section" id="download">
+      <div class="section-heading centered">
+        <p class="kicker">DOWNLOAD MIC MUTE</p>
+        <h2>Try it on your next call.</h2>
+        <p id="platform-note">Start with the macOS preview.</p>
+      </div>
+      <div class="download-grid">
+        <article class="download-card">
+          <div class="download-card-heading"><div><h3>macOS</h3><p>macOS 14 or newer</p></div><span class="availability">Available</span></div>
+          <p>Menu-bar status, global shortcuts, push-to-talk, device selection, and local settings.</p>
+          <a class="button button-dark full" href="https://github.com/anuj452005/Mic-Mute/releases/download/v0.1.0/Mic-Mute-0.1.0-macOS.dmg" download>Download DMG</a>
+          <p class="fine-print">Ad-hoc signed preview; not Apple notarized. macOS may show a security prompt.</p>
+        </article>
+        <article class="download-card">
+          <div class="download-card-heading"><div><h3>Windows</h3><p>Windows 10 and 11</p></div><span class="availability pending">In development</span></div>
+          <p>The shared workflow and Core Audio adapter are implemented. The Windows package and physical-device checks are not finished.</p>
+          <button class="button button-disabled full" type="button" disabled>Windows build coming soon</button>
+          <p class="fine-print">No placeholder installer. A download will appear after packaging and verification.</p>
+        </article>
+      </div>
+      <div class="install-steps"><strong>Install on macOS</strong><span>Open the DMG, drag Mic Mute to Applications, and launch it. Look for the microphone icon in your menu bar.</span></div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-heading"><p class="kicker">A FEW GOOD QUESTIONS</p><h2>Before you install.</h2></div>
+      <div class="faq-list">
+        <details><summary>What is the default shortcut?</summary><p>On macOS, press <kbd>Control</kbd> + <kbd>Option</kbd> + <kbd>M</kbd>. On Windows, press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd>. You can change it in Settings.</p></details>
+        <details><summary>Does Mic Mute record or upload audio?</summary><p>No. The core mute workflow does not record audio, send it anywhere, or require an account.</p></details>
+        <details><summary>Why does my meeting app still show its own unmuted icon?</summary><p>Device-level mute and an app's internal mute button are different. Mic Mute silences the selected device; the meeting app may not update its own icon.</p></details>
+        <details><summary>What happens if my microphone disconnects?</summary><p>Mic Mute falls back to the current controllable default microphone when your saved device is no longer available.</p></details>
+        <details><summary>Is this the final production release?</summary><p>No. This is an early macOS test build. It is ad-hoc signed and not notarized. Windows packaging and physical-device verification are still pending.</p></details>
+      </div>
+    </section>
+
+    <section class="final-cta"><h2>One key. Every app. Muted.</h2><p>Download the macOS preview and try the shortcut yourself.</p><a class="button button-dark" href="https://github.com/anuj452005/Mic-Mute/releases/download/v0.1.0/Mic-Mute-0.1.0-macOS.dmg" download>Download for macOS</a><span>macOS 14+ · No account · Local by default</span></section>
+  </main>
+
+  <footer><a class="brand" href="#top"><img src="assets/mic.svg" alt="" width="25" height="25"><span>Mic Mute</span></a><p>Local-first microphone control.</p><span>© <span id="year">2026</span> Mic Mute</span></footer>
+</body>
+</html>

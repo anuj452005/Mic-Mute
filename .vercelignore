@@ -1,0 +1,9 @@
+.venv
+.briefcase
+build
+dist
+logs
+.pytest_cache
+.vercel
+website/downloads
+node_modules

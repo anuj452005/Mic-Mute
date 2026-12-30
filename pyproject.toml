@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mic-mute"
+version = "0.1.0"
+description = "Privacy-focused global microphone mute for macOS and Windows"
+license = "LicenseRef-Proprietary"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "PySide6-Essentials>=6.8,<7",
+  "pynput>=1.8,<2",
+  "platformdirs>=4,<5",
+  "pycaw>=20240204; platform_system == 'Windows'",
+]
+
+[project.optional-dependencies]
+dev = [
+  "briefcase>=0.3,<1",
+  "pytest>=8,<10",
+]
+
+[project.scripts]
+micmute = "micmute.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.briefcase]
+project_name = "mic-mute"
+bundle = "app.micmute"
+version = "0.1.0"
+
+[tool.briefcase.app.micmute]
+formal_name = "Mic Mute"
+description = "Privacy-focused global microphone mute"
+long_description = "A local menu-bar and tray utility for global microphone mute, push-to-talk, and visible status."
+sources = ["src/micmute"]
+test_sources = ["tests"]
+requires = [
+  "PySide6-Essentials>=6.8,<7",
+  "pynput>=1.8,<2",
+  "platformdirs>=4,<5",
+]
+test_requires = ["pytest>=8,<10"]
+
+[tool.briefcase.app.micmute.macOS]
+min_os_version = "14.0"
+requires = []
+
+[tool.briefcase.app.micmute.windows]
+requires = ["pycaw>=20240204"]
