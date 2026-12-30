@@ -185,7 +185,7 @@ Sign the MSIX with a trusted code-signing certificate before distribution.
 
 ## Website
 
-The production site is [microphone-mute.vercel.app](https://microphone-mute.vercel.app/) and includes a six-second animated product demo with accessible playback controls and a reduced-motion fallback.
+The production site is [microphone-mute.vercel.app](https://microphone-mute.vercel.app/) and includes a six-second 1080p/30 fps product preview built from macOS interface imagery, with accessible playback controls and a reduced-motion fallback.
 
 Preview the static site locally:
 
