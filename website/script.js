@@ -9,3 +9,9 @@ if (isMac) {
 }
 
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+const demoVideo = document.querySelector('#demo-video');
+if (demoVideo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  demoVideo.pause();
+  demoVideo.removeAttribute('autoplay');
+}

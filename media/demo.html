@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+:root{--ink:#151a25;--blue:#4f7cff}*{box-sizing:border-box}html,body{margin:0;width:960px;height:640px;overflow:hidden;background:#f5f5f9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}body{display:flex;flex-direction:column;align-items:center}.brand{height:72px;display:flex;align-items:center;gap:10px;font-size:20px;font-weight:720;letter-spacing:-.4px}.brand img{width:30px;height:30px}.brand span{color:#8a8f9c;font-size:12px;font-weight:500;margin-left:8px;letter-spacing:0}.laptop{width:790px;height:474px;position:relative}.screen{width:730px;height:435px;margin:auto;background:#0e1521;border:8px solid #272c35;border-bottom-width:13px;border-radius:22px 22px 7px 7px;overflow:hidden;box-shadow:0 18px 40px #20253525}.menubar{height:34px;background:#e8ecf3;color:#3c4654;display:flex;align-items:center;padding:0 14px;font-size:11px}.menubar .app{font-weight:650}.system{margin-left:auto;display:flex;gap:12px;color:#7c8796;letter-spacing:2px}.mic-menu{display:flex;align-items:center;gap:5px;margin-left:13px;padding:4px 8px;border-radius:6px;background:#fff8;color:#1f2a3a;font-weight:700;font-size:9px;min-width:47px}.mic-menu img{width:13px;height:13px}.mic-menu.muted{background:#e1f3e9;color:#1b7550}.desktop{height:386px;position:relative;background:linear-gradient(150deg,#162338,#0b1220)}.meeting-title{position:absolute;top:22px;left:25px;color:#d5ddeb;font-size:13px;font-weight:600}.meeting-title small{display:block;color:#758399;font-size:9px;font-weight:400;margin-top:4px}.tiles{position:absolute;left:25px;right:25px;top:65px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{height:112px;border:1px solid #344154;border-radius:10px;background:#1c2a3e;display:flex;align-items:center;justify-content:center;position:relative}.avatar{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#344968;color:#dce6f8;font-size:15px;font-weight:650}.tile:nth-child(2) .avatar{background:#3b405e}.tile:nth-child(3) .avatar{background:#274c4c}.tile:nth-child(4) .avatar{background:#4c3b58}.tile span{position:absolute;bottom:8px;left:10px;color:#a7b5c9;font-size:9px}.keyboard-hint{position:absolute;left:0;right:0;bottom:20px;text-align:center;color:#8494ab;font-size:10px;letter-spacing:.5px}.base{width:790px;height:32px;background:linear-gradient(#cbd0d9,#a7aeb9);clip-path:polygon(3% 0,97% 0,100% 75%,97% 100%,3% 100%,0 75%);border-radius:0 0 18px 18px;box-shadow:0 16px 22px #252a381c;position:relative}.base:before{content:"";position:absolute;left:6%;right:6%;top:2px;height:15px;border-radius:3px;background:repeating-linear-gradient(90deg,#656e7b 0,#656e7b 32px,#99a2ae 32px,#99a2ae 36px);opacity:.65}.notch{position:absolute;left:42%;right:42%;top:0;height:8px;background:#929aa6;border-radius:0 0 7px 7px}.shortcut{height:84px;display:flex;align-items:center;justify-content:center;gap:10px}.shortcut .label{font-size:13px;color:#737b8b;margin-right:8px}.keys{display:flex;align-items:center;gap:9px}.keys span{color:#9a9eaa}.keys kbd{width:48px;height:44px;display:grid;place-items:center;background:#fff;border:1px solid #d9dce4;border-bottom-width:3px;border-radius:8px;box-shadow:0 3px 8px #252b390a;font:600 21px inherit;transition:transform .12s,background .12s,border-color .12s}.pressed .keys kbd{transform:translateY(2px);background:#e6edff;border-color:#7d9cf0}.status-caption{position:absolute;top:22px;right:25px;padding:7px 10px;border-radius:7px;font-size:10px;font-weight:700;letter-spacing:.6px;background:#3a2430;color:#ffb3b7;border:1px solid #65333e;transition:all .2s}.status-caption.muted{background:#153d32;color:#9ce3be;border-color:#24624c}.flash{position:absolute;inset:0;background:#4f7cff;opacity:0;pointer-events:none}.pressed .flash{animation:flash .4s ease-out}@keyframes flash{0%{opacity:.13}100%{opacity:0}}.pressed .status-caption{transform:scale(.96)}
+</style>
+</head>
+<body>
+<div class="brand"><img src="../website/assets/mic.svg" alt=""><strong>Mic Mute</strong><span>macOS preview</span></div>
+<div class="laptop" id="demo">
+  <div class="screen">
+    <div class="menubar"><span class="app">Finder</span><div class="system">⌁ ◌ ◍</div><div class="mic-menu" id="mic-menu"><img id="mic-icon" src="../website/assets/mic.svg" alt=""><span id="mic-text">LIVE</span></div></div>
+    <div class="desktop">
+      <div class="meeting-title">Weekly product sync<small>4 participants</small></div>
+      <div class="status-caption" id="status-caption">MIC LIVE</div>
+      <div class="tiles"><div class="tile"><div class="avatar">JD</div><span>Jordan</span></div><div class="tile"><div class="avatar">AK</div><span>Alex</span></div><div class="tile"><div class="avatar">SM</div><span>Sam</span></div><div class="tile"><div class="avatar">YOU</div><span>You</span></div></div>
+      <div class="keyboard-hint">ONE SHORTCUT. EVERY APP.</div>
+      <div class="flash"></div>
+    </div>
+  </div>
+  <div class="base"><div class="notch"></div></div>
+</div>
+<div class="shortcut"><span class="label">Try it anywhere</span><div class="keys"><kbd>⌃</kbd><span>+</span><kbd>⌥</kbd><span>+</span><kbd>M</kbd></div></div>
+<script>
+window.setStage = (stage) => {
+  const demo = document.getElementById('demo');
+  const menu = document.getElementById('mic-menu');
+  const icon = document.getElementById('mic-icon');
+  const text = document.getElementById('mic-text');
+  const caption = document.getElementById('status-caption');
+  demo.classList.toggle('pressed', stage === 'press' || stage === 'press-live');
+  const muted = stage === 'muted' || stage === 'press';
+  menu.classList.toggle('muted', muted);
+  icon.src = muted ? '../website/assets/mic-muted.svg' : '../website/assets/mic.svg';
+  text.textContent = muted ? 'MUTED' : 'LIVE';
+  caption.textContent = muted ? 'MIC MUTED' : 'MIC LIVE';
+  caption.classList.toggle('muted', muted);
+};
+</script>
+</body>
+</html>

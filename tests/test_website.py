@@ -79,6 +79,17 @@ def test_shortcut_documentation_matches_cross_platform_defaults() -> None:
     assert "No audio recording" in content or "no audio recording" in content
 
 
+def test_demo_media_is_local_and_accessible() -> None:
+    content = (SITE / "index.html").read_text(encoding="utf-8")
+
+    assert 'id="demo-video"' in content
+    assert "autoplay muted loop playsinline controls" in content
+    for name in ("mic-mute-demo.mp4", "mic-mute-demo.gif", "mic-mute-poster.png"):
+        artifact = SITE / "media" / name
+        assert artifact.is_file()
+        assert artifact.stat().st_size > 1_000
+
+
 def test_page_has_responsive_and_accessible_document_structure() -> None:
     parser = parse_site()
 

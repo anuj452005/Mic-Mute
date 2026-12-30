@@ -127,7 +127,7 @@ QT_QPA_PLATFORM=offscreen .venv/bin/python -m pytest -q
 node --check website/script.js
 ```
 
-Current local suite: **93 tests**.
+Current local suite: **94 tests**.
 
 Coverage includes controller safety, verified mute writes, state transitions, external changes, macOS and Windows audio adapters, Carbon and Windows hotkeys, settings, login items, native menu-bar behavior, CLI behavior, offscreen UI behavior, and website/download integrity.
 
@@ -185,7 +185,7 @@ Sign the MSIX with a trusted code-signing certificate before distribution.
 
 ## Website
 
-The production site is [microphone-mute.vercel.app](https://microphone-mute.vercel.app/).
+The production site is [microphone-mute.vercel.app](https://microphone-mute.vercel.app/) and includes a six-second animated product demo with accessible playback controls and a reduced-motion fallback.
 
 Preview the static site locally:
 
